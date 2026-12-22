@@ -1,0 +1,9 @@
+# nicolas-f45/sql-snippets
+coverage/
+Thumbs.db
+dist/
+.vscode/
+.env.*.local
+*.log
+*.db
+*.sqlite
